@@ -2,3 +2,4 @@ ROAD MAP PEMBUATAN APLIKASI
 
 1. Minggu 1 : Instalasi Node JS dan Pembuatan API CRUD User dengan MongoDB (Mongoose).
 2. Minggu 2 : Pembuatan API CRUD Exercise dengan MongoDB (Mongoose).
+3. Minggu 3 : Install React-JS dan Membuat Layout Tampilan Aplikasi.
